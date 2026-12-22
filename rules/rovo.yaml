@@ -1,0 +1,12 @@
+tool: rovo
+label: Rovo CLI
+binary: rovo
+home: ~/.rovo
+enabled: true
+mode: multi-select
+
+mappings:
+  - type: skills
+    source: skills
+    target: skills
+    itemType: skill

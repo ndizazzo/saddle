@@ -183,6 +183,15 @@ describe("load-config", () => {
       }
     });
 
+    it("links bundled Rovo CLI skills under the user's .rovo directory", () => {
+      mkfile(path.join(tmpDir, "skills", "example", "SKILL.md"), "Example");
+      const { discoverProfiles } = require("../scripts/install-core.js");
+      const rovo = discoverProfiles(tmpDir).filter((profile) => profile.tool === "rovo");
+
+      assert.strictEqual(rovo.length, 1);
+      assert.strictEqual(rovo[0].actions[0].target, path.join(os.homedir(), ".rovo", "skills", "example"));
+    });
+
     it("loads rules from YAML files in rules directory", () => {
       mkdir(rulesDir);
       mkfile(

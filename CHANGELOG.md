@@ -7,6 +7,14 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- Rovo CLI rule for linking personal skills into `~/.rovo/skills/`.
+
+---
+
 ## [0.9.3] — 2026-04-08
 
 ### Changed
