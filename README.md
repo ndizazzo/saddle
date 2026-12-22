@@ -19,7 +19,7 @@
 
 <p align="center">
   Keep your agents, skills, commands, and configurations in sync across<br>
-  Claude Code, Codex, Copilot, Cursor, Gemini, and OpenCode — on every machine.
+  Claude Code, Codex, Copilot, Cursor, Gemini, OpenCode, and Rovo CLI — on every machine.
 </p>
 
 <p align="center">
@@ -59,6 +59,9 @@ The interactive TUI detects which AI tools are installed and walks you through l
 | Cursor      | `~/.cursor`          |   ✓    |   ✓    |    ✓     |      —      |                    —                    |
 | Gemini      | `~/.gemini`          |   ✓    |   ✓    |    ✓     | `GEMINI.md` | `configurations/gemini/` → `~/.gemini/` |
 | OpenCode    | `~/.config/opencode` |   ✓    |   ✓    |    ✓     | `AGENTS.md` |   `opencode/` → `~/.config/opencode/`   |
+| Rovo CLI    | `~/.rovo`            |   ✓    |   —    |    —     |      —      |                    —                    |
+
+For [Rovo CLI](https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta), Saddle links each skill into `~/.rovo/skills/`. If you already have a rules directory, copy [`rovo.yaml`](rules/rovo.yaml) into it to enable the profile.
 
 ---
 
